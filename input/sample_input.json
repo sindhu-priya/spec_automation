@@ -1,0 +1,15 @@
+{
+  "excipient_name": "Lactose Monohydrate",
+  "material_name_table": {
+    "material_code": "MAT-001",
+    "internal_name": "LAC_MONO"
+  },
+  "material_master_data": {
+    "shelf_life": "24 months",
+    "storage_condition": "Store below 25°C",
+    "source": "ABC Pharma",
+    "source_location": "Germany",
+    "primary_contact_material": "HDPE"
+  }
+}
+    
